@@ -1,0 +1,525 @@
+{
+  "name": "Nixswallow",
+  "badgeLabel": "Nixs",
+  "signingKey": "0f0c2004ab25cec16c72bb473c5d63b404519f1618a4f005f04da66dffb79bc9",
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Hentai Torrent (Torrent)",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.hentaitorrent",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.hentaitorrent-v14.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.hentaitorrent.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "6",
+        "versionName": "14.6",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "isTorrent": true,
+        "sources": [
+          {
+            "id": "5093529078954574163",
+            "name": "Hentai Torrent (Torrent)",
+            "language": "all",
+            "homeUrl": "https://www.hentaitorrents.com"
+          }
+        ]
+      },
+      {
+        "name": "Jable",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.jable",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.jable-v14.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.jable.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "3",
+        "versionName": "14.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4927468808524123411",
+            "name": "Jable",
+            "language": "zh",
+            "homeUrl": "https://jable.tv"
+          },
+          {
+            "id": "889668913079212135",
+            "name": "Jable",
+            "language": "en",
+            "homeUrl": "https://jable.tv"
+          },
+          {
+            "id": "7335707215680841826",
+            "name": "Jable",
+            "language": "ja",
+            "homeUrl": "https://jable.tv"
+          }
+        ]
+      },
+      {
+        "name": "JavGG",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.javgg",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.javgg-v14.23.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.javgg.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "23",
+        "versionName": "14.23",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3378993382379910095",
+            "name": "JavGG",
+            "language": "all",
+            "homeUrl": "https://javgg.net"
+          }
+        ]
+      },
+      {
+        "name": "Jav Guru",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.javguru",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.javguru-v14.48.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.javguru.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "48",
+        "versionName": "14.48",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8546813608934181796",
+            "name": "Jav Guru",
+            "language": "all",
+            "homeUrl": "https://jav.guru"
+          }
+        ]
+      },
+      {
+        "name": "MissAV",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.missav",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.missav-v14.34.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.missav.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "34",
+        "versionName": "14.34",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "168969881246615628",
+            "name": "MissAV",
+            "language": "all",
+            "homeUrl": "https://missav.live",
+            "mirrorUrls": [
+              "https://missav.live",
+              "https://missav.ai",
+              "https://missav.ws"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "SupJav",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.supjav",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.supjav-v14.32.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.supjav.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "32",
+        "versionName": "14.32",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4473019365642465410",
+            "name": "SupJav",
+            "language": "en",
+            "homeUrl": "https://supjav.com"
+          },
+          {
+            "id": "3152122063691493374",
+            "name": "SupJav",
+            "language": "ja",
+            "homeUrl": "https://supjav.com"
+          },
+          {
+            "id": "2689098384082963484",
+            "name": "SupJav",
+            "language": "zh",
+            "homeUrl": "https://supjav.com"
+          }
+        ]
+      },
+      {
+        "name": "Xnxx",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.xnxx-v14.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.xnxx.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "4",
+        "versionName": "14.4",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1853973586604481267",
+            "name": "Xnxx",
+            "language": "all",
+            "homeUrl": "https://www.xnxx.com"
+          }
+        ]
+      },
+      {
+        "name": "Xvideos",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.xvideos",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-all.xvideos-v14.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.all.xvideos.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "4",
+        "versionName": "14.4",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8016727706963226859",
+            "name": "Xvideos",
+            "language": "all",
+            "homeUrl": "https://www.xvideos.com"
+          }
+        ]
+      },
+      {
+        "name": "haho.moe",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hahomoe",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.hahomoe-v16.12.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.hahomoe.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "12",
+        "versionName": "16.12",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3727306173180829340",
+            "name": "haho.moe",
+            "language": "en",
+            "homeUrl": "https://haho.moe"
+          }
+        ]
+      },
+      {
+        "name": "hanime.tv",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hanime",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.hanime-v16.26.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.hanime.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "26",
+        "versionName": "16.26",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2649711761599612719",
+            "name": "hanime.tv",
+            "language": "en",
+            "homeUrl": "https://hanime.tv"
+          }
+        ]
+      },
+      {
+        "name": "HentaiHaven",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hentaihaven",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.hentaihaven-v16.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.hentaihaven.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "10",
+        "versionName": "16.10",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1700779054663752842",
+            "name": "HentaiHaven",
+            "language": "en",
+            "homeUrl": "https://hentaihaven.xxx"
+          }
+        ]
+      },
+      {
+        "name": "HentaiMama",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hentaimama",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.hentaimama-v16.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.hentaimama.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "10",
+        "versionName": "16.10",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8058423919997530503",
+            "name": "HentaiMama",
+            "language": "en",
+            "homeUrl": "https://hentaimama.io"
+          }
+        ]
+      },
+      {
+        "name": "Hstream",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hstream",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.hstream-v16.14.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.hstream.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "14",
+        "versionName": "16.14",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8733115911403916257",
+            "name": "Hstream",
+            "language": "en",
+            "homeUrl": "https://hstream.moe"
+          }
+        ]
+      },
+      {
+        "name": "Oppai Stream",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.oppaistream",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.oppaistream-v16.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.oppaistream.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "8",
+        "versionName": "16.8",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1938195875614354298",
+            "name": "Oppai Stream",
+            "language": "en",
+            "homeUrl": "https://oppai.stream"
+          }
+        ]
+      },
+      {
+        "name": "Pornhub",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.pornhub",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.pornhub-v16.10.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.pornhub.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "10",
+        "versionName": "16.10",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3208952811632821250",
+            "name": "Pornhub",
+            "language": "en",
+            "homeUrl": "https://www.pornhub.com"
+          }
+        ]
+      },
+      {
+        "name": "Rule34Video",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.rule34video",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.rule34video-v16.12.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.rule34video.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "12",
+        "versionName": "16.12",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9212790518101043860",
+            "name": "Rule34Video",
+            "language": "en",
+            "homeUrl": "https://rule34video.com"
+          }
+        ]
+      },
+      {
+        "name": "Hentaijk",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaijk",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-es.hentaijk-v14.22.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.es.hentaijk.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "22",
+        "versionName": "14.22",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4616479108300191837",
+            "name": "Hentaijk",
+            "language": "es",
+            "homeUrl": "https://hentaijk.com"
+          }
+        ]
+      },
+      {
+        "name": "Hentaila",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaila",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-es.hentaila-v14.50.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.es.hentaila.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "50",
+        "versionName": "14.50",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6447194598203666818",
+            "name": "Hentaila",
+            "language": "es",
+            "homeUrl": "https://hentaila.com"
+          }
+        ]
+      },
+      {
+        "name": "HentaiTk",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaitk",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-es.hentaitk-v14.31.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.es.hentaitk.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "31",
+        "versionName": "14.31",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7726637677864789742",
+            "name": "HentaiTk",
+            "language": "es",
+            "homeUrl": "https://hentaitk.net"
+          }
+        ]
+      },
+      {
+        "name": "TioanimeH",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.tioanimeh",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-es.tioanimeh-v14.40.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.es.tioanimeh.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "40",
+        "versionName": "14.40",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3109175441268108091",
+            "name": "TioAnime",
+            "language": "es",
+            "homeUrl": "https://tioanime.com"
+          },
+          {
+            "id": "754333127542778562",
+            "name": "TioHentai",
+            "language": "es",
+            "homeUrl": "https://tiohentai.com"
+          }
+        ]
+      },
+      {
+        "name": "VeoHentai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.veohentai",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-es.veohentai-v14.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.es.veohentai.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "2",
+        "versionName": "14.2",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1192827176989085393",
+            "name": "VeoHentai",
+            "language": "es",
+            "homeUrl": "https://veohentai.com"
+          }
+        ]
+      },
+      {
+        "name": "MiniOppai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.minioppai",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-id.minioppai-v14.20.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.id.minioppai.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "20",
+        "versionName": "14.20",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3422641844834047610",
+            "name": "MiniOppai",
+            "language": "id",
+            "homeUrl": "https://minioppai.org"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Saturn",
+        "packageName": "eu.kanade.tachiyomi.animeextension.it.hentaisaturn",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-it.hentaisaturn-v14.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.it.hentaisaturn.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "7",
+        "versionName": "14.7",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5832452298268268088",
+            "name": "HentaiSaturn",
+            "language": "it",
+            "homeUrl": "https://www.hentaisaturn.tv"
+          }
+        ]
+      },
+      {
+        "name": "Hanime1.me",
+        "packageName": "eu.kanade.tachiyomi.animeextension.zh.hanime1",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-zh.hanime1-v14.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.zh.hanime1.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "8",
+        "versionName": "14.8",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2853734405579058222",
+            "name": "Hanime1.me",
+            "language": "zh",
+            "homeUrl": "https://hanime1.me"
+          }
+        ]
+      }
+    ]
+  }
+}

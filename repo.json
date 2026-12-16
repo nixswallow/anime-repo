@@ -1,0 +1,9 @@
+{
+  "index_v2": "https://raw.githubusercontent.com/nixswallow/anime-repo/main/index.pb",
+  "meta": {
+    "name": "Nixswallow",
+    "shortName": "nixswallow",
+    "website": "https://github.com/nixswallow/anime-repo",
+    "signingKeyFingerprint": "0f0c2004ab25cec16c72bb473c5d63b404519f1618a4f005f04da66dffb79bc9"
+  }
+}
