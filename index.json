@@ -1,7 +1,7 @@
 {
   "name": "Nixswallow",
   "badgeLabel": "Nixs",
-  "signingKey": "0f0c2004ab25cec16c72bb473c5d63b404519f1618a4f005f04da66dffb79bc9",
+  "signingKey": "cba82d0e0bf9aaa61b719dccc092d50fec86430075b5981e73d8369a5e246403",
   "extensionList": {
     "extensions": [
       {
@@ -231,6 +231,26 @@
             "name": "hanime.tv",
             "language": "en",
             "homeUrl": "https://hanime.tv"
+          }
+        ]
+      },
+      {
+        "name": "Hentaigasm",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.Hentaigasm",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/apk/aniyomi-en.hentaigasm-v16.11.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/nixswallow/anime-repo@main/icon/eu.kanade.tachiyomi.animeextension.en.hentaigasm.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "11",
+        "versionName": "16.11",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5204415813117705297",
+            "name": "Hentaigasm",
+            "language": "en",
+            "homeUrl": "https://hentaigasm.com"
           }
         ]
       },
